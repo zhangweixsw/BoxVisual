@@ -2,7 +2,7 @@
 
 ## 安装、升级与卸载
 
-使用 Windows 10 或 11 的 x64 电脑。安装包包含 WebView2 离线安装程序，BoxVisual 安装在当前用户范围内。下载 `BoxVisual-v0.9.14-Windows-x64-setup.exe` 后双击运行，从开始菜单打开 BoxVisual。已有早期版本时，先保存工程、关闭应用，再运行新安装包。
+使用 Windows 10 或 11 的 x64 电脑。BoxVisual 安装在当前用户范围内。缺少 WebView2 时，安装程序会联网获取运行库。下载 `BoxVisual-v0.9.14-Windows-x64-setup.exe` 后双击运行，从开始菜单打开 BoxVisual。已有早期版本时，先保存工程、关闭应用，再运行新安装包。
 
 左下角「指南 → 检查更新」会从 GitHub 读取版本。发现新版后先点「下载更新」，校验结束后保存工程，再点「安装更新」。更新时应用会关闭。若网络连接失败，可在 MooTop 重新下载安装包并运行。按需在 Windows 的「设置 → 应用 → 已安装的应用」卸载 BoxVisual，卸载前备份工程和 Illustrator 桥接文件。如需清除用户资料，请先核对 `%LOCALAPPDATA%\BoxVisual` 下的 AI 配置和桥接目录。
 
