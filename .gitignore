@@ -1,0 +1,15 @@
+node_modules/
+dist/
+.tools/
+src-tauri/target/
+test-results/
+*.log
+artifacts/
+/交付/
+/website/
+/src-tauri/gen/
+*.tsbuildinfo
+.env
+.env.*
+*.key
+*.pfx

@@ -1,0 +1,255 @@
+.dieline-editor {
+  width: calc(100vw - 32px);
+  height: calc(100dvh - 32px);
+  background: #fff;
+  border-radius: 14px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 16px 80px #17243a44;
+  color: #26354a;
+  font-size: 13px;
+}
+.dieline-editor * {
+  box-sizing: border-box;
+}
+.dieline-editor button {
+  padding: 7px 10px;
+  border: 1px solid #d8e0ea;
+  border-radius: 6px;
+  background: white;
+  color: #30435b;
+  cursor: pointer;
+  font-size: 12px;
+}
+.dieline-editor button:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.dieline-editor button:hover:not(:disabled) {
+  background: #edf5ff;
+}
+.dieline-editor button[aria-pressed="true"],
+.dieline-editor button.primary {
+  background: #2676dc;
+  color: white;
+  border-color: #2676dc;
+}
+.dieline-editor header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 16px;
+  border-bottom: 1px solid #e1e6ed;
+}
+.dieline-editor header strong {
+  font-size: 18px;
+  margin-right: 16px;
+}
+.dieline-editor header span {
+  color: #66758b;
+}
+.dieline-editor nav {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 9px 12px;
+  border-bottom: 1px solid #e1e6ed;
+}
+.dieline-editor nav i {
+  width: 1px;
+  height: 22px;
+  background: #ddd;
+  margin: 0 5px;
+}
+.dieline-editor label {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.dieline-editor input[type="checkbox"] {
+  width: auto;
+}
+.dieline-body {
+  display: flex;
+  min-height: 0;
+  flex: 1;
+}
+.dieline-stage {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  background: #f1f4f8;
+  overflow: hidden;
+}
+.dieline-stage svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+  user-select: none;
+  overscroll-behavior: contain;
+}
+.dieline-hint {
+  position: absolute;
+  bottom: 12px;
+  left: 12px;
+  padding: 7px 10px;
+  background: #ffffffe0;
+  border-radius: 6px;
+  color: #61728a;
+  line-height: 1.7;
+  pointer-events: none;
+  font-size: 11px;
+}
+.dieline-editor aside {
+  width: 290px;
+  padding: 12px;
+  overflow-y: auto;
+  border-left: 1px solid #dbe3ef;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.dieline-editor aside h3 {
+  font-size: 13px;
+  margin: 4px 0;
+}
+.dieline-editor aside p {
+  margin: 2px 0;
+  color: #6b778a;
+}
+.dieline-editor aside label {
+  justify-content: space-between;
+}
+.dieline-editor select,
+.dieline-editor input[type="number"] {
+  border: 1px solid #dbe3ef;
+  border-radius: 5px;
+  padding: 5px;
+  max-width: 155px;
+  background: #fff;
+}
+.dieline-roles {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+}
+.dieline-roles button {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+.dieline-roles b {
+  width: 12px;
+  height: 3px;
+  display: block;
+}
+.dieline-editor details {
+  border-top: 1px solid #e4e9f0;
+  padding-top: 8px;
+}
+.dieline-editor summary {
+  cursor: pointer;
+  margin-bottom: 7px;
+}
+.dieline-editor details button {
+  display: block;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  margin-bottom: 4px;
+}
+.dieline-issues {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.dieline-issues button {
+  text-align: left;
+  color: #bc3544;
+  overflow-wrap: anywhere;
+}
+.dieline-issues small {
+  display: block;
+  opacity: 0.7;
+  margin-top: 3px;
+}
+.dieline-node {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.dieline-editor footer {
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  border-top: 1px solid #dbe3ef;
+}
+.dieline-editor footer > span {
+  flex: 1;
+  text-align: right;
+}
+.dieline-zoom {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+.dieline-zoom input {
+  width: 78px;
+}
+@media (max-width: 900px) {
+  .dieline-editor {
+    width: 100vw;
+    height: 100dvh;
+    border-radius: 0;
+  }
+  .dieline-editor aside {
+    width: 240px;
+  }
+  .dieline-editor footer {
+    flex-wrap: wrap;
+  }
+  .dieline-editor nav {
+    gap: 4px;
+  }
+  .dieline-hint {
+    max-width: 90%;
+    font-size: 10px;
+  }
+}
+
+.dieline-issues {
+  max-height: 32vh;
+  min-height: 60px;
+  overflow-y: auto;
+  flex-shrink: 0;
+}
+.dieline-assist {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  border-block: 1px solid #e1e7ef;
+  padding: 10px 0;
+}
+.dieline-assist p {
+  font-size: 11px;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+.dieline-assist input[type="number"] {
+  width: 90px;
+}
+.dieline-origin {
+  font-size: 11px;
+  line-height: 1.6;
+}
+.dieline-note {
+  padding: 8px 10px;
+  background: #eff8f6;
+  border: 1px solid #cce5de;
+  border-radius: 6px;
+  color: #286258 !important;
+  font-size: 11px;
+  line-height: 1.6;
+}

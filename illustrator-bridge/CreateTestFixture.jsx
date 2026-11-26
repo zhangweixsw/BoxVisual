@@ -1,0 +1,2 @@
+#target illustrator
+(function(){var u=72/25.4,d=app.documents.add(DocumentColorSpace.RGB,200*u,100*u);d.layers[0].name='BoxVisual QA 原始刀模';var r=d.pathItems.add();r.setEntirePath([[0,0],[200*u,0],[200*u,-100*u],[0,-100*u]]);r.closed=true;r.filled=false;r.stroked=true;for(var i=0;i<2;i++){var p=d.pathItems.add();p.setEntirePath([[100*u,0],[100*u,-100*u]]);p.filled=false;p.stroked=true;}var t=d.textFrames.add();t.contents='BoxVisual QA';t.position=[10,-20];d.selection=null;return d.name;})();

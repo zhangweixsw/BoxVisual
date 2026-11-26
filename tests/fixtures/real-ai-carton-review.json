@@ -1,0 +1,365 @@
+{
+  "summary": "按现有源线段分类：套版色外轮廓及上下左右凸起轮廓判为外沿切线cut；中心上下盖两侧由外轮廓转入内部的短水平/短垂直段判为内部开缝slit，并保留其工艺让位；RGB(255,0,0)红线多为面板分界或内部压痕，判为直线折痕fold。疑点：path15、path17相对相邻边界约有0.5mm偏移，可能为工艺让位；path6、path7、path9、path10内部短开缝端点靠近折痕端部，建议人工复核开缝深度；未发现曲线折痕，外轮廓圆弧仍按切线处理。",
+  "suggestions": [
+    {
+      "segmentId": "path0#0",
+      "role": "cut",
+      "confidence": 0.98,
+      "reason": "右侧外轮廓垂直边，套版色切线。"
+    },
+    {
+      "segmentId": "path1#0",
+      "role": "cut",
+      "confidence": 0.98,
+      "reason": "左侧面板上边缘外轮廓，套版色切线。"
+    },
+    {
+      "segmentId": "path2#0",
+      "role": "cut",
+      "confidence": 0.97,
+      "reason": "左侧外轮廓斜边，套版色切线。"
+    },
+    {
+      "segmentId": "path2#1",
+      "role": "cut",
+      "confidence": 0.98,
+      "reason": "左侧外轮廓垂直边，套版色切线。"
+    },
+    {
+      "segmentId": "path2#2",
+      "role": "cut",
+      "confidence": 0.97,
+      "reason": "左下外轮廓斜边，套版色切线。"
+    },
+    {
+      "segmentId": "path2#3",
+      "role": "cut",
+      "confidence": 0.98,
+      "reason": "左侧面板下边缘外轮廓，套版色切线。"
+    },
+    {
+      "segmentId": "path3#0",
+      "role": "cut",
+      "confidence": 0.95,
+      "reason": "右下凸起外轮廓短斜边，套版色切线。"
+    },
+    {
+      "segmentId": "path3#1",
+      "role": "cut",
+      "confidence": 0.97,
+      "reason": "右下凸起外轮廓斜边，套版色切线。"
+    },
+    {
+      "segmentId": "path3#2",
+      "role": "cut",
+      "confidence": 0.98,
+      "reason": "右下凸起底边外轮廓，套版色切线。"
+    },
+    {
+      "segmentId": "path3#3",
+      "role": "cut",
+      "confidence": 0.97,
+      "reason": "右下凸起外轮廓斜边，套版色切线。"
+    },
+    {
+      "segmentId": "path3#4",
+      "role": "cut",
+      "confidence": 0.95,
+      "reason": "右下凸起外轮廓短斜边，套版色切线。"
+    },
+    {
+      "segmentId": "path3#5",
+      "role": "cut",
+      "confidence": 0.98,
+      "reason": "右下凸起外轮廓垂直边，套版色切线。"
+    },
+    {
+      "segmentId": "path4#0",
+      "role": "cut",
+      "confidence": 0.98,
+      "reason": "左下凸起外轮廓垂直边，套版色切线。"
+    },
+    {
+      "segmentId": "path4#1",
+      "role": "cut",
+      "confidence": 0.95,
+      "reason": "左下凸起外轮廓短斜边，套版色切线。"
+    },
+    {
+      "segmentId": "path4#2",
+      "role": "cut",
+      "confidence": 0.97,
+      "reason": "左下凸起外轮廓斜边，套版色切线。"
+    },
+    {
+      "segmentId": "path4#3",
+      "role": "cut",
+      "confidence": 0.98,
+      "reason": "左下凸起底边外轮廓，套版色切线。"
+    },
+    {
+      "segmentId": "path4#4",
+      "role": "cut",
+      "confidence": 0.97,
+      "reason": "左下凸起外轮廓斜边，套版色切线。"
+    },
+    {
+      "segmentId": "path4#5",
+      "role": "cut",
+      "confidence": 0.95,
+      "reason": "左下凸起外轮廓短斜边，套版色切线。"
+    },
+    {
+      "segmentId": "path5#0",
+      "role": "cut",
+      "confidence": 0.95,
+      "reason": "右上凸起外轮廓短斜边，套版色切线。"
+    },
+    {
+      "segmentId": "path5#1",
+      "role": "cut",
+      "confidence": 0.97,
+      "reason": "右上凸起外轮廓斜边，套版色切线。"
+    },
+    {
+      "segmentId": "path5#2",
+      "role": "cut",
+      "confidence": 0.98,
+      "reason": "右上凸起顶边外轮廓，套版色切线。"
+    },
+    {
+      "segmentId": "path5#3",
+      "role": "cut",
+      "confidence": 0.97,
+      "reason": "右上凸起外轮廓斜边，套版色切线。"
+    },
+    {
+      "segmentId": "path5#4",
+      "role": "cut",
+      "confidence": 0.95,
+      "reason": "右上凸起外轮廓短斜边，套版色切线。"
+    },
+    {
+      "segmentId": "path5#5",
+      "role": "cut",
+      "confidence": 0.98,
+      "reason": "右上凸起外轮廓垂直边，套版色切线。"
+    },
+    {
+      "segmentId": "path6#0",
+      "role": "cut",
+      "confidence": 0.96,
+      "reason": "中心下盖左侧外轮廓垂直切线。"
+    },
+    {
+      "segmentId": "path6#1",
+      "role": "slit",
+      "confidence": 0.85,
+      "reason": "由外轮廓转入内部的短水平切口，作为开缝/让位保留。"
+    },
+    {
+      "segmentId": "path6#2",
+      "role": "slit",
+      "confidence": 0.8,
+      "reason": "内部短垂直切口，靠近折痕端部，作为开缝让位保留。"
+    },
+    {
+      "segmentId": "path7#0",
+      "role": "cut",
+      "confidence": 0.96,
+      "reason": "中心上盖右侧外轮廓垂直切线。"
+    },
+    {
+      "segmentId": "path7#1",
+      "role": "slit",
+      "confidence": 0.85,
+      "reason": "由外轮廓转入内部的短水平切口，作为开缝/让位保留。"
+    },
+    {
+      "segmentId": "path7#2",
+      "role": "slit",
+      "confidence": 0.8,
+      "reason": "内部短垂直切口，靠近折痕端部，作为开缝让位保留。"
+    },
+    {
+      "segmentId": "path8#0",
+      "role": "cut",
+      "confidence": 0.98,
+      "reason": "左上凸起外轮廓垂直边，套版色切线。"
+    },
+    {
+      "segmentId": "path8#1",
+      "role": "cut",
+      "confidence": 0.95,
+      "reason": "左上凸起外轮廓短斜边，套版色切线。"
+    },
+    {
+      "segmentId": "path8#2",
+      "role": "cut",
+      "confidence": 0.97,
+      "reason": "左上凸起外轮廓斜边，套版色切线。"
+    },
+    {
+      "segmentId": "path8#3",
+      "role": "cut",
+      "confidence": 0.98,
+      "reason": "左上凸起顶边外轮廓，套版色切线。"
+    },
+    {
+      "segmentId": "path8#4",
+      "role": "cut",
+      "confidence": 0.97,
+      "reason": "左上凸起外轮廓斜边，套版色切线。"
+    },
+    {
+      "segmentId": "path8#5",
+      "role": "cut",
+      "confidence": 0.95,
+      "reason": "左上凸起外轮廓短斜边，套版色切线。"
+    },
+    {
+      "segmentId": "path9#0",
+      "role": "cut",
+      "confidence": 0.96,
+      "reason": "中心下盖右侧外轮廓垂直切线。"
+    },
+    {
+      "segmentId": "path9#1",
+      "role": "slit",
+      "confidence": 0.85,
+      "reason": "由外轮廓转入内部的短水平切口，作为开缝/让位保留。"
+    },
+    {
+      "segmentId": "path9#2",
+      "role": "slit",
+      "confidence": 0.8,
+      "reason": "内部短垂直切口，靠近折痕端部，作为开缝让位保留。"
+    },
+    {
+      "segmentId": "path10#0",
+      "role": "cut",
+      "confidence": 0.96,
+      "reason": "中心上盖左侧外轮廓垂直切线。"
+    },
+    {
+      "segmentId": "path10#1",
+      "role": "slit",
+      "confidence": 0.85,
+      "reason": "由外轮廓转入内部的短水平切口，作为开缝/让位保留。"
+    },
+    {
+      "segmentId": "path10#2",
+      "role": "slit",
+      "confidence": 0.8,
+      "reason": "内部短垂直切口，靠近折痕端部，作为开缝让位保留。"
+    },
+    {
+      "segmentId": "path11#0",
+      "role": "cut",
+      "confidence": 0.97,
+      "reason": "底部外轮廓圆弧段，套版色切线，非折痕。"
+    },
+    {
+      "segmentId": "path11#1",
+      "role": "cut",
+      "confidence": 0.98,
+      "reason": "底部外轮廓底边，套版色切线。"
+    },
+    {
+      "segmentId": "path11#2",
+      "role": "cut",
+      "confidence": 0.97,
+      "reason": "底部外轮廓圆弧段，套版色切线，非折痕。"
+    },
+    {
+      "segmentId": "path12#0",
+      "role": "cut",
+      "confidence": 0.97,
+      "reason": "顶部外轮廓圆弧段，套版色切线，非折痕。"
+    },
+    {
+      "segmentId": "path12#1",
+      "role": "cut",
+      "confidence": 0.98,
+      "reason": "顶部外轮廓顶边，套版色切线。"
+    },
+    {
+      "segmentId": "path12#2",
+      "role": "cut",
+      "confidence": 0.97,
+      "reason": "顶部外轮廓圆弧段，套版色切线，非折痕。"
+    },
+    {
+      "segmentId": "path13#0",
+      "role": "fold",
+      "confidence": 0.92,
+      "reason": "底部中心内部水平红线，判断为底盖折痕。"
+    },
+    {
+      "segmentId": "path14#0",
+      "role": "fold",
+      "confidence": 0.92,
+      "reason": "顶部中心内部水平红线，判断为上盖折痕。"
+    },
+    {
+      "segmentId": "path15#0",
+      "role": "fold",
+      "confidence": 0.9,
+      "reason": "中心上部分界水平红线，判断为折痕；与相邻边界略偏移，可能为工艺让位。"
+    },
+    {
+      "segmentId": "path16#0",
+      "role": "fold",
+      "confidence": 0.9,
+      "reason": "右侧面板上边界水平红线，判断为折痕。"
+    },
+    {
+      "segmentId": "path16#1",
+      "role": "fold",
+      "confidence": 0.92,
+      "reason": "右侧面板垂直红线，判断为折痕。"
+    },
+    {
+      "segmentId": "path16#2",
+      "role": "fold",
+      "confidence": 0.9,
+      "reason": "右侧面板下边界水平红线，判断为折痕。"
+    },
+    {
+      "segmentId": "path17#0",
+      "role": "fold",
+      "confidence": 0.9,
+      "reason": "中心下部分界水平红线，判断为折痕；与相邻边界略偏移，可能为工艺让位。"
+    },
+    {
+      "segmentId": "path18#0",
+      "role": "fold",
+      "confidence": 0.92,
+      "reason": "左中面板垂直红线，判断为折痕。"
+    },
+    {
+      "segmentId": "path18#1",
+      "role": "fold",
+      "confidence": 0.92,
+      "reason": "左中面板下部水平红线，判断为折痕。"
+    },
+    {
+      "segmentId": "path18#2",
+      "role": "fold",
+      "confidence": 0.92,
+      "reason": "左中面板垂直红线，判断为折痕。"
+    },
+    {
+      "segmentId": "path18#3",
+      "role": "fold",
+      "confidence": 0.92,
+      "reason": "左中面板上部水平红线，判断为折痕。"
+    },
+    {
+      "segmentId": "path19#0",
+      "role": "fold",
+      "confidence": 0.92,
+      "reason": "左侧面板垂直红线，判断为折痕。"
+    }
+  ]
+}

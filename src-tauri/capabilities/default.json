@@ -1,0 +1,14 @@
+{
+  "identifier": "main",
+  "description": "Local project open/save and window lifecycle",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "core:window:allow-destroy",
+    "dialog:allow-open",
+    "dialog:allow-save",
+    "dialog:allow-ask",
+    "fs:allow-read-text-file",
+    "fs:allow-write-file"
+  ]
+}
